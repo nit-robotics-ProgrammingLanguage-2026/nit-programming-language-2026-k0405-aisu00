@@ -9,8 +9,23 @@ int main(void) {
      これらの値すべてをdouble型として計算した計算結果のa(桁数指定なし)を表示するようなプログラムとせよ．
      */
     
+#include <stdio.h>
 
+int main(void) {
+    double x;
+    double a;
+    double r = 4.0;
+    double pi = 3.141592;
 
-     
+    scanf("%lf", &x);
+
+    a = x / (2.0 * pi * (r / 2.0)) * 360.0;
+
+    printf("%f\n", a);
+
+    return 0;
+}
+ 
+    
     return 0;
 }
